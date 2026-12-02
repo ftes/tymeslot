@@ -179,7 +179,7 @@ defmodule Tymeslot.MixProject do
       # Plug for setting conn.remote_ip from proxy headers
       {:remote_ip, "~> 1.1"},
       {:stream_data, "~> 1.1", only: :test},
-      {:fluffy, "~> 0.9.0-rc.5", only: :test},
+      {:fluffy, "~> 0.9.0-rc.8", only: :test},
       {:phoenix_ecto, "~> 4.6"}
     ]
   end
