@@ -10,7 +10,6 @@ defmodule TymeslotWeb.E2E.BookerSteps do
 
   import Fluffy
   import Fluffy.Locator
-  import Fluffy.Playwright, only: [all: 2]
 
   import TymeslotWeb.E2EHelpers,
     only: [css_in: 2, evaluate_script: 2, evaluate_script: 3, test_id_in: 2]
